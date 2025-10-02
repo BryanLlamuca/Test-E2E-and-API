@@ -1,0 +1,106 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 1,
+    "pending": 0,
+    "failures": 0,
+    "start": "2025-10-02T00:44:28.884Z",
+    "end": "2025-10-02T00:44:36.436Z",
+    "duration": 7552,
+    "testsRegistered": 1,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "6b9c4cae-4047-4979-8172-3c9633263158",
+      "title": "",
+      "fullFile": "cypress\\e2e\\e2e.cy.js",
+      "file": "cypress\\e2e\\e2e.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "98a6b551-8eeb-4a56-96f9-1a1f692eb01b",
+          "title": "Flujo de compra en Saucedemo",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Debería completar el flujo de compra exitosamente",
+              "fullTitle": "Flujo de compra en Saucedemo Debería completar el flujo de compra exitosamente",
+              "timedOut": null,
+              "duration": 4549,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit(baseUrl);\n// 1. Login\ncy.get('[data-test=\"username\"]').type('standard_user');\ncy.get('[data-test=\"password\"]').type('secret_sauce');\ncy.get('[data-test=\"login-button\"]').click();\n// 2. Agregar productos al carrito\ncy.get('[data-test=\"add-to-cart-sauce-labs-backpack\"]').click();\ncy.get('[data-test=\"add-to-cart-sauce-labs-bike-light\"]').click();\n// 3. Ir al carrito\ncy.get('.shopping_cart_link').click();\ncy.get('.cart_item').should('have.length', 2);\n// 4. Checkout\ncy.get('[data-test=\"checkout\"]').click();\ncy.get('[data-test=\"firstName\"]').type('Bryan');\ncy.get('[data-test=\"lastName\"]').type('Llamuca');\ncy.get('[data-test=\"postalCode\"]').type('180150');\ncy.get('[data-test=\"continue\"]').click();\n// 5. Finalizar compra\ncy.get('[data-test=\"finish\"]').click();\n// 6. Mensaje final\ncy.get('[data-test=\"complete-header\"]').should('have.text', 'Thank you for your order!');",
+              "err": {},
+              "uuid": "8d49ab71-3214-43bf-9b57-39e7b7f1aeff",
+              "parentUUID": "98a6b551-8eeb-4a56-96f9-1a1f692eb01b",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "8d49ab71-3214-43bf-9b57-39e7b7f1aeff"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 4549,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": true,
+        "json": true,
+        "charts": true
+      },
+      "version": "6.3.0"
+    }
+  }
+}

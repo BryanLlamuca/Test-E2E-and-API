@@ -1,0 +1,17 @@
+Conclusiones del ejercicio E2E Saucedemo:
+
+1. El flujo de compra en Saucedemo fue automatizado correctamente con Cypress.
+2. El login con credenciales válidas (standard_user / secret_sauce) funcionó sin inconvenientes.
+3. Se valido la adición de 2 productos al carrito y su visualización correcta.
+4. El formulario de checkout aceptó los datos simulados y permitió avanzar hasta el final.
+5. Se finalizo hasta el mesaje: "THANK YOU FOR YOUR ORDER".
+6. Cypress demostró ser una herramienta ágil, lo cual facilita la ejecucion del test.
+
+Conclusiones del ejercicio API Petstore:
+
+1. Se logró automatizar el flujo completo de CRUD sobre la entidad "mascota" de la Petstore.
+2. Se verificó que los endpoints permiten añadir, consultar, actualizar y filtrar datos correctamente.
+3. El uso de Cypress facilitó la integración con assertions y reporting.
+4. Los IDs dinámicos garantizaron que no hubiera colisiones en las pruebas.
+5. La API de Petstore es un buen ejemplo para validar habilidades de testing, ya que cubre un ciclo de vida completo.
+6. La API de Petstore al ser publica se puede tener algunos inconvenientes, ya que al realizar las pruebas a veces funiona y a veses no.
